@@ -1,7 +1,8 @@
 I mostly do stuff for [Tavo](https://hub.tavoai.dev/?lang=en-US), feel free to convert anything for SillyTavern or other sites/programs. Always credit me.
 
-**Support & Contact**
+### Support & Contact
 - Kofi: https://ko-fi.com/clowuds
+- Buy me a coffee: https://buymeacoffee.com/clowuds
 - Discord: `@clowuds.`
 
 The things I do takes time and effort, your support keep me going!
