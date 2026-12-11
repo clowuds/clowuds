@@ -5,7 +5,7 @@ I mostly do stuff for [Tavo](https://hub.tavoai.dev/?lang=en-US), feel free to c
 ### Support & Contact
 - Kofi: https://ko-fi.com/clowuds
 - Buy me a coffee: https://buymeacoffee.com/clowuds
-- Discord: `@clowuds.`
+- Discord: `@theclowuds`
 
 The things I do takes time and effort, your support keep me going
 
