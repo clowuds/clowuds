@@ -1,5 +1,5 @@
-My Preset: https://clowuds.github.io/nimbus
-EJS Prerender: 
+- My Preset: https://clowuds.github.io/nimbus
+- EJS Prerender: https://clowuds.github.io/ejs-prerender
 
 I mostly do stuff for [Tavo](https://hub.tavoai.dev/?lang=en-US), feel free to convert anything for [SillyTavern](https://github.com/sillytavern/SillyTavern) or other sites/programs. Always credit me.
 
