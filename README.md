@@ -1,5 +1,6 @@
 - **My Preset**: https://clowuds.github.io/nimbus
 - **EJS Prerender**: https://clowuds.github.io/ejs-prerender
+- **HTML to TXT or MD**: https://clowuds.github.io/html-to-text
 
 I mostly do stuff for [Tavo](https://hub.tavoai.dev/?lang=en-US), feel free to convert anything for [SillyTavern](https://github.com/sillytavern/SillyTavern) or other sites/programs. Always credit me.
 
